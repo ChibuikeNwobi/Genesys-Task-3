@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #2f4f4f;
+}
+
+.first {
+    position: sticky;
+    width: '100%';
+    background-color: #2f4f4fda;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 30px;
+
+}
+
+.hero-text{
+    text-align: center;
+    align-items:flex-end;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+}
+.bg-img {
+    max-width: 600px;
+    border-radius: 8px;
+    display: block;
+    margin: 10px;
+    box-shadow: 8px black
+}
