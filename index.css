@@ -21,17 +21,84 @@ body {
 
 }
 
-.hero-text{
-    text-align: center;
-    align-items:flex-end;
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 20px;
-    letter-spacing: 0.5px;
+.hero-content {
+    display: flex;
+    flex-direction: row;
+    background-color: #414141;
 }
+
+.hero-text {
+    width: 500px;
+    margin: 100px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+}
+
 .bg-img {
     max-width: 600px;
-    border-radius: 8px;
+    border-radius: 16px;
     display: block;
     margin: 10px;
     box-shadow: 8px black
 }
+
+button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #4CAF50;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s, font 0.3s;
+}
+
+a:hover {
+    font: 30px;
+    background-color: #2f4f4f;
+
+}
+
+.fixed-box {
+    display: flex;
+    justify-content: right;
+    padding: 10px;
+    padding-right: 80px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+    position: fixed;
+    width: 300px;
+    bottom: 0;
+    right: 0;
+    border: 1px solid black;
+    background-color: #a2d6d6fd;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 30%;
+    height: auto;
+    border-radius: 8px;
+   
+}
+
+.foot {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
